@@ -21,7 +21,7 @@ A personal embedded systems and mechatronics project that uses a microcontroller
 
 ## Project Documentation
 
-For details on the mechanical design, actuator selection, control logic, engineering challenges, and testing, see the [Project Showcase](YOUR_GOOGLE_DOCS_OR_PDF_LINK).
+For details on the mechanical design, actuator selection, control logic, engineering challenges, and testing, see the [Project Showcase](https://docs.google.com/document/d/1piCwQN__iXtbV2hDFdl12C7HCBy-czSX5wKyUlr17So/edit?usp=sharing).
 
 ## Demonstration
 
